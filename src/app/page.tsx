@@ -25,7 +25,7 @@ const taskSchema = z.object({
 
 export default function PlannerPage() {
   const [tasks, setTasks] = useState<Task[]>([]);
-  const [notificationsEnabled, setNotificationsEnabled] = useState(false);
+  const [notificationsEnabled, setNotificationsEnabled] = useState(true);
   const [isMounted, setIsMounted] = useState(false);
 
   useEffect(() => {
