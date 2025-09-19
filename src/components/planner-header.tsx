@@ -5,6 +5,7 @@ import { Switch } from '@/components/ui/switch';
 import { Label } from '@/components/ui/label';
 import { useToast } from '@/hooks/use-toast';
 import { Sparkles, Bell } from 'lucide-react';
+import { ThemeToggle } from '@/components/theme-toggle';
 
 interface PlannerHeaderProps {
   notificationsEnabled: boolean;
@@ -63,17 +64,20 @@ export function PlannerHeader({ notificationsEnabled, setNotificationsEnabled }:
             Pitstop Planner
           </h1>
         </div>
-        <div className="flex items-center space-x-2">
-          <Bell className="h-4 w-4 text-muted-foreground" />
-          <Label htmlFor="notifications-switch" className="text-sm text-muted-foreground hidden sm:block">
-            Reminders
-          </Label>
-          <Switch
-            id="notifications-switch"
-            checked={notificationsEnabled}
-            onCheckedChange={handleNotificationsChange}
-            aria-label="Toggle task reminders"
-          />
+        <div className="flex items-center space-x-4">
+          <div className="flex items-center space-x-2">
+            <Bell className="h-4 w-4 text-muted-foreground" />
+            <Label htmlFor="notifications-switch" className="text-sm text-muted-foreground hidden sm:block">
+              Reminders
+            </Label>
+            <Switch
+              id="notifications-switch"
+              checked={notificationsEnabled}
+              onCheckedChange={handleNotificationsChange}
+              aria-label="Toggle task reminders"
+            />
+          </div>
+          <ThemeToggle />
         </div>
       </div>
     </header>
