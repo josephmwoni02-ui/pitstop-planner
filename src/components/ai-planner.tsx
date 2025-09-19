@@ -92,7 +92,7 @@ export function AiPlanner() {
     <Card className="sticky top-24 shadow-sm hover:shadow-md transition-shadow duration-300">
       <CardHeader>
         <CardTitle className="flex items-center gap-2 font-headline text-2xl">
-          <Sparkles className="text-accent" />
+          <Bot className="text-accent" />
           AI Planner
         </CardTitle>
         <CardDescription>Get unstuck and find inspiration for your day.</CardDescription>
@@ -101,7 +101,7 @@ export function AiPlanner() {
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
           <TabsList className="grid w-full grid-cols-2">
             <TabsTrigger value="suggest">
-              <Bot className="mr-2 h-4 w-4" /> Suggest
+              <Sparkles className="mr-2 h-4 w-4" /> Suggest
             </TabsTrigger>
             <TabsTrigger value="ideas">
               <Wand2 className="mr-2 h-4 w-4" /> Get Ideas
