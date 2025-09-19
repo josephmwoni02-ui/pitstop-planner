@@ -30,7 +30,7 @@ export default function PlannerPage() {
 
   useEffect(() => {
     setIsMounted(true);
-    const storedTasks = localStorage.getItem('daydream-tasks');
+    const storedTasks = localStorage.getItem('pitstop-tasks');
     if (storedTasks) {
       setTasks(JSON.parse(storedTasks));
     }
@@ -38,7 +38,7 @@ export default function PlannerPage() {
 
   useEffect(() => {
     if (isMounted) {
-      localStorage.setItem('daydream-tasks', JSON.stringify(tasks));
+      localStorage.setItem('pitstop-tasks', JSON.stringify(tasks));
     }
   }, [tasks, isMounted]);
 
@@ -178,7 +178,7 @@ export default function PlannerPage() {
       </main>
 
       <footer className="text-center p-4 text-sm text-muted-foreground">
-        <p>&copy; {new Date().getFullYear()} DayDream Planner. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Pitstop Planner. All rights reserved.</p>
       </footer>
     </div>
   );

@@ -60,7 +60,7 @@ export function PlannerHeader({ notificationsEnabled, setNotificationsEnabled }:
         <div className="flex items-center gap-2">
           <Sparkles className="h-8 w-8 text-primary-foreground bg-primary p-1.5 rounded-md" />
           <h1 className="text-xl md:text-2xl font-bold font-headline text-foreground">
-            DayDream Planner
+            Pitstop Planner
           </h1>
         </div>
         <div className="flex items-center space-x-2">
